@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Data — dataset is fetched/unpacked locally, not committed
+data/archive.zip
+data/input/*
+!data/input/.gitkeep
+data/processing/*
+!data/processing/.gitkeep
+data/output/*
+!data/output/.gitkeep
+
+# Airflow runtime
+logs/*
+!logs/.gitkeep
+plugins/*
+!plugins/.gitkeep
+airflow.cfg
+airflow.db
+standalone_admin_password.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Docker
+.env
